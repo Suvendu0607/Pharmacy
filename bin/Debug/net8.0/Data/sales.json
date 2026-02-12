@@ -1,0 +1,11 @@
+[
+  {
+    "Id": 1,
+    "MedicineId": 3,
+    "MedicineName": "Ibuprofen 400mg",
+    "QuantitySold": 10,
+    "SalePrice": 7.25,
+    "TotalAmount": 72.50,
+    "SaleDate": "2026-02-12T15:42:12.020436+05:30"
+  }
+]

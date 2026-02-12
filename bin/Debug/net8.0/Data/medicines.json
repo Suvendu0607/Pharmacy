@@ -1,0 +1,56 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol 500mg",
+    "Notes": "Common pain reliever and fever reducer",
+    "ExpiryDate": "2026-03-29T15:37:58.4120897+05:30",
+    "Quantity": 150,
+    "Price": 5.99,
+    "Brand": "HealthPlus"
+  },
+  {
+    "Id": 2,
+    "FullName": "Amoxicillin 250mg",
+    "Notes": "Antibiotic for bacterial infections",
+    "ExpiryDate": "2026-02-27T15:37:58.412603+05:30",
+    "Quantity": 8,
+    "Price": 12.50,
+    "Brand": "MediCare"
+  },
+  {
+    "Id": 3,
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Anti-inflammatory pain reliever",
+    "ExpiryDate": "2026-05-13T15:37:58.4126046+05:30",
+    "Quantity": 190,
+    "Price": 7.25,
+    "Brand": "PharmaGlobal"
+  },
+  {
+    "Id": 4,
+    "FullName": "Omeprazole 20mg",
+    "Notes": "Reduces stomach acid production",
+    "ExpiryDate": "2026-06-12T15:37:58.4126048+05:30",
+    "Quantity": 5,
+    "Price": 15.00,
+    "Brand": "WellnessCo"
+  },
+  {
+    "Id": 5,
+    "FullName": "Cetirizine 10mg",
+    "Notes": "Antihistamine for allergies",
+    "ExpiryDate": "2026-02-22T15:37:58.412605+05:30",
+    "Quantity": 75,
+    "Price": 8.99,
+    "Brand": "AllergyRelief"
+  },
+  {
+    "Id": 6,
+    "FullName": "Telismart",
+    "Notes": "High Pressure",
+    "ExpiryDate": "2029-06-07T00:00:00",
+    "Quantity": 1,
+    "Price": 115.0,
+    "Brand": "Telmistartan"
+  }
+]

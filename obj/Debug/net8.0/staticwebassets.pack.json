@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\css\\styles.css",
+      "PackagePath": "staticwebassets\\css\\styles.css"
+    },
+    {
+      "Id": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\js\\app.jsx",
+      "PackagePath": "staticwebassets\\js\\app.jsx"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PharmacyAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PharmacyAPI.props",
+      "PackagePath": "build\\PharmacyAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PharmacyAPI.props",
+      "PackagePath": "buildMultiTargeting\\PharmacyAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PharmacyAPI.props",
+      "PackagePath": "buildTransitive\\PharmacyAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

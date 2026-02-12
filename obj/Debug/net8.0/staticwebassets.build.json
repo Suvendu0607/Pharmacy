@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "2UKjRaXcY87dgwR65EuvjQtXFIAHyrU3fgLeTQqwUSU=",
+  "Source": "PharmacyAPI",
+  "BasePath": "_content/PharmacyAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PharmacyAPI\\wwwroot",
+      "Source": "PharmacyAPI",
+      "ContentRoot": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/PharmacyAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\css\\styles.css",
+      "SourceId": "PharmacyAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/PharmacyAPI",
+      "RelativePath": "css/styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\styles.css"
+    },
+    {
+      "Identity": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\index.html",
+      "SourceId": "PharmacyAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/PharmacyAPI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\js\\app.jsx",
+      "SourceId": "PharmacyAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\ABCPharmacy\\PharmacyAPI\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/PharmacyAPI",
+      "RelativePath": "js/app.jsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\app.jsx"
+    }
+  ]
+}
